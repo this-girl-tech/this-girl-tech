@@ -1,22 +1,18 @@
-# 🌸 Hi, I’m H
+# Hi, I'm H 🌸
 
-I started coding around 5–6 years ago… 💻
+I explain tech simply, the way I wish someone had explained it to me. I started coding around 6 years ago and studied Computer Science, but most of what I know came from building things and breaking them.
 
-Since then, I’ve fallen in love with explaining things in a way that feels  
-simple, clear, and beginner-friendly — the way I wish someone explained them to me.
+## Start here
 
-🎓 I studied Computer Science, but most of my real learning came from building things,
-breaking things, and helping others understand them without confusion.
+| If you want to | Open |
+|---|---|
+| Fix a Git mistake | [Git Rescue](https://github.com/this-girl-tech/git-rescue) |
+| Save a quick cheat sheet | [Reels PDF Vault](https://github.com/this-girl-tech/reels-pdf-vault) |
+| Read my carousels as PDFs | [Carousel PDF Library](https://github.com/this-girl-tech/carousel-pdf-library) |
+| Start system design | [System Design for Beginners](https://github.com/this-girl-tech/system-design-for-Beginners) |
+| Learn DSA without the overwhelm | [DSA Unlocked](https://github.com/this-girl-tech/dsa-unlocked) |
+| Decide what to learn next | [Dev Confusion to Clarity](https://github.com/this-girl-tech/dev-confusion-to-clarity) |
 
-### 💡 What I Care About
-- Learning in public  
-- Clear explanations  
-- Helping beginners feel confident  
-- Staying consistent and improving every day  
+New explanations go up on Instagram first: [@this.girl.tech](https://www.instagram.com/this.girl.tech/)
 
-### 🌱 My Motto  
-Code. Content. Clarity.  
-If I understand something, I explain it — simply.
-
-### 🌙 If you love learning, creating, or just improving a little each day —  
-you’ll feel at home here. 🌸
+Code. Content. Clarity.
